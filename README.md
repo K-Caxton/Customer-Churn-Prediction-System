@@ -1,7 +1,7 @@
 # Customer Churn Prediction System
 
 ## Overview
-The Customer Churn Prediction System is a machine learning project that predicts whether a telecommunications customer is likely to leave a service provider. It uses customer demographic information, account details, subscribed services, and billing information to estimate churn probability.
+The Customer Churn Prediction System is a machine learning project that predicts whether a telecommunications customer is likely to leave a service provider. It uses customer demographic information, account details, subscribed services, and billing information to estimate churn probability. Streamlit live app: https://k-caxton-customer-churn-prediction-system-appapp-iubwnk.streamlit.app/
 
 ## Objectives
 - Explore and prepare customer churn data.
